@@ -1,5 +1,6 @@
 {
   "version": 2,
+  "regions": ["bom1"],
   "rewrites": [
     { "source": "/api/accounts/:path*", "destination": "https://gdrive.webbuddies.cc.cd/api/accounts/:path*" },
     { "source": "/api/files", "destination": "https://gdrive.webbuddies.cc.cd/api/files" },
