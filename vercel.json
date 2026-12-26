@@ -1,6 +1,7 @@
 {
   "version": 2,
   "rewrites": [
+    { "source": "/api/accounts/:path*", "destination": "https://gdrive.webbuddies.cc.cd/api/accounts/:path*" },
     { "source": "/api/files", "destination": "https://gdrive.webbuddies.cc.cd/api/files" },
     { "source": "/api/files/:path*", "destination": "https://gdrive.webbuddies.cc.cd/api/files/:path*" },
     { "source": "/api/images", "destination": "https://gdrive.webbuddies.cc.cd/api/images" },
